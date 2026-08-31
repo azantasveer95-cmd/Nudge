@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title with N logo-->
+    <title>About Nudge</title>
+    <link rel="icon" type="image/png" sizes="48x48" href="{{ url_for('static', filename='images/logo.png') }}">
+
+    <!-- Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Page styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a class="brand">
+            <img src="static/images/logo.png" alt="Nudge logo">
+            <span>Nudge</span>
+        </a>
+        <form action="/" method="get" class="nav-form">
+            <button type="submit" class="nav-button">
+                <span>←</span>
+                Home
+            </button>
+        </form>
+    </nav>
+
+    <!-- Main content -->
+    <main class="about-container">
+
+        <section class="about-card">
+            <!-- Heading -->
+            <h1>About Nudge</h1>
+            <p class="intro">
+                Debugging should help you learn, not just give you the answer.
+            </p>
+
+            <!-- What is Nudge -->
+            <section class="content-section">
+                <h2>What is Nudge?</h2>
+                <p>
+                    <strong>Nudge is an AI-powered Socratic debugger designed
+                    to help you understand and solve programming problems.</strong>
+                </p>
+                <p>
+                    When you're stuck on a programming problem, Nudge doesn't
+                    simply replace your code with a corrected version. Instead,
+                    it guides you through the debugging process by asking
+                    questions and giving carefully chosen hints.
+                </p>
+            </section>
+
+            <!-- How it works -->
+            <section class="content-section">
+                <h2>How Nudge Works</h2>
+
+                <div class="steps">
+
+                    <div class="step">
+                        <div class="step-number">01</div>
+                        <div>
+                            <h3>Describe your problem</h3>
+                            <p>
+                                Enter your code and explain what isn't working.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">02</div>
+                        <div>
+                            <h3>Nudge analyzes your problem</h3>
+
+                            <p>
+                                The system examines your code and identifies
+                                areas that may need attention.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="step">
+                        <div class="step-number">03</div>
+
+                        <div>
+                            <h3>Get a guiding question</h3>
+
+                            <p>
+                                Instead of immediately revealing the solution,
+                                Nudge asks a question that helps you investigate
+                                the problem yourself.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">04</div>
+
+                        <div>
+                            <h3>Think and investigate</h3>
+
+                            <p>
+                                Use the question to examine your code and
+                                reasoning.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">05</div>
+
+                        <div>
+                            <h3>Solve the problem</h3>
+
+                            <p>
+                                Find the solution yourself and understand
+                                why it works.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- Why Socratic -->
+            <section class="content-section">
+                <h2>Why Socratic Debugging?</h2>
+                <p>
+                    Traditional AI coding assistants can make debugging
+                    faster by giving you the answer. But getting the answer
+                    doesn't always mean understanding the problem.
+                </p>
+                <p>
+                    Nudge takes a different approach:
+                </p>
+                <blockquote>
+                    It doesn't just fix your bug.
+                    <br>
+                    <strong>It helps you understand your bug.</strong>
+                </blockquote>
+                <p>
+                    The goal is to develop your debugging and problem-solving
+                    skills so that you gradually become better at finding and
+                    fixing problems independently.
+                </p>
+            </section>
+
+            <!-- Philosophy -->
+            <section class="philosophy">
+                <h2>The Philosophy</h2>
+
+                <div class="philosophy-text">
+                    Think.
+                    <span>Question.</span>
+                    Investigate.
+                    <span>Solve.</span>
+                </div>
+                <p>
+                    Nudge is not designed to replace your thinking.
+                </p>
+                <p class="final-line">
+                    It is designed to <strong>nudge it in the right direction.</strong>
+                </p>
+            </section>
+
+            <!-- CTA -->
+            <div class="cta">
+                <form action="/debugger" method="get">
+                    <button type="submit" class="debug-button">
+                        Start Debugging →
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+
+</html>

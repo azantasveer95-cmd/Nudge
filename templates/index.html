@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- My prject css link -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Title with N logo -->
+    <title>Nudge</title>
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/logo.png') }}">
+
+</head>
+
+<body class="indexbody">
+    <!-- Main hero section: quick entry to start debugging or learn more -->
+    <main class="hero">
+
+        <div class="glass-card">
+            <div class="logo-container">
+                <!-- Brand logo -->
+                <img class="nudge-logo" src="{{ url_for('static', filename='images/logo.png') }}" alt="Nudge logo">
+            </div>
+            <!-- Main title -->
+            <h1 class="hero-title">Welcome to <span>Nudge</span></h1>
+            <!-- Subtitle -->
+            <p class="hero-subtitle">The Socratic Debugger for Students</p>
+            <div class="hero-buttons">
+                <!-- Start debugger button -->
+                <form action="/debugger" method="get">
+                    <button type="submit" class="btn btn-primary">
+                        <span>▶</span>
+                        Start Debugging
+                    </button>
+                </form>
+                <!-- About Learn more button -->
+                <form action="/about" method="get">
+                    <button type="submit" class="btn btn-secondary">
+                        Learn More
+                        <span>→</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+
+</html>
