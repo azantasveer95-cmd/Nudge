@@ -407,6 +407,30 @@
     }
 }
 
+@media (max-width: 430px) {
+    .hero {
+        padding: 18px 14px;
+    }
+
+    .glass-card {
+        padding: 30px 18px;
+        border-radius: 18px;
+    }
+
+    .nudge-logo {
+        width: 84px;
+        height: 84px;
+    }
+
+    .hero-title {
+        letter-spacing: 0.5px;
+    }
+
+    .hero-subtitle {
+        max-width: 280px;
+    }
+}
+
 @media (max-width: 380px) {
 
     .glass-card {
@@ -417,6 +441,7 @@
         width: 82px;
         height: 82px;
     }
+}
 
     .hero-title {
         font-size: 1.8rem;
@@ -429,7 +454,6 @@
     .btn {
         max-width: 250px;
     }
-}
 
 @media (prefers-reduced-motion: reduce) {
     *,

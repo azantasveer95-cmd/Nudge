@@ -493,3 +493,89 @@
     margin-bottom: 4px !important;
   }
 }
+
+@media (max-width: 430px) {
+  .debugger-page {
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    padding: 0.9rem 0.9rem;
+    margin: 0 0 0.75rem;
+    gap: 0.45rem;
+  }
+
+  .topbar .brand img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .topbar .brand span {
+    font-size: 1.2rem;
+  }
+
+  .tagline {
+    width: 100%;
+    font-size: 0.72rem;
+  }
+
+  .debugger-page .panels {
+    padding: 0.6rem 0.6rem 0.9rem;
+    gap: 0.7rem;
+  }
+
+  .debugger-page .panel {
+    min-height: 260px;
+  }
+
+  .debugger-page .panel-header {
+    padding: 0.7rem 0.8rem;
+    min-height: 44px;
+  }
+
+  .debugger-page .panel-header h2 {
+    letter-spacing: 0.12em;
+  }
+
+  .debugger-page .panel-badge {
+    padding: 0.28rem 0.5rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+  }
+
+  .debugger-page .goal-body,
+  .debugger-page .hint-body {
+    padding: 0.8rem 0.8rem 0.9rem;
+  }
+
+  .debugger-page .goal-input {
+    min-height: 80px;
+    max-height: 80px;
+    font-size: 0.9rem;
+  }
+
+  .debugger-page .code-editor,
+  .debugger-page .CodeMirror {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .topbar {
+    padding: 0.8rem 0.75rem;
+  }
+
+  .debugger-page .panels {
+    padding-left: 0.45rem;
+    padding-right: 0.45rem;
+  }
+
+  .debugger-page .panel-header h2 {
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+  }
+
+  .debugger-page .analyse-code-btn {
+    font-size: 0.8rem;
+  }
+}

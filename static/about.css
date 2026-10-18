@@ -318,6 +318,125 @@ blockquote strong {
         0 10px 28px rgba(37, 99, 235, 0.30);
 }
 
+@media (max-width: 720px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        padding: 14px 18px;
+        gap: 10px;
+    }
+
+    .brand {
+        font-size: 1.3rem;
+    }
+
+    .nav-button {
+        font-size: 0.82rem;
+        padding: 0.4rem 0.2rem;
+    }
+
+    .about-container {
+        padding: 26px 14px 36px;
+    }
+
+    .about-card {
+        padding: 28px 18px;
+        border-radius: 20px;
+    }
+
+    h1 {
+        font-size: clamp(2rem, 10vw, 2.7rem);
+    }
+
+    .intro {
+        margin-bottom: 36px;
+        font-size: 1rem;
+    }
+
+    .content-section {
+        margin-bottom: 36px;
+    }
+
+    .content-section h2,
+    .philosophy h2 {
+        font-size: 1.35rem;
+    }
+
+    .step {
+        flex-direction: column;
+        gap: 14px;
+        padding: 18px 16px;
+    }
+
+    .step-number {
+        min-width: 36px;
+        width: 36px;
+        height: 36px;
+        font-size: 0.72rem;
+    }
+
+    .philosophy {
+        padding: 24px 18px;
+    }
+
+    .philosophy-text {
+        font-size: clamp(1.15rem, 6vw, 1.7rem);
+    }
+
+    .cta {
+        margin-top: 30px;
+    }
+
+    .debug-button {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 420px) {
+    .navbar {
+        padding: 12px 14px;
+    }
+
+    .brand img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .brand {
+        font-size: 1.15rem;
+    }
+
+    .nav-button {
+        font-size: 0.78rem;
+    }
+
+    .about-card {
+        padding: 22px 14px;
+    }
+
+    .intro {
+        margin-bottom: 28px;
+    }
+
+    .step h3 {
+        font-size: 0.96rem;
+    }
+
+    .step p,
+    .content-section p,
+    .philosophy p {
+        font-size: 0.94rem;
+    }
+
+    blockquote {
+        padding: 18px 16px;
+        font-size: 0.95rem;
+    }
+}
+
 @media (max-width: 700px) {
 
     .navbar {
