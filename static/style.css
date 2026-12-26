@@ -4,7 +4,7 @@
   font-family: 'Inter', 'Segoe UI', sans-serif;
   background:
     linear-gradient(135deg, rgba(2, 6, 23, 0.75), rgba(2, 6, 23, 0.35)),
-    url("images/background.png") center/cover no-repeat;
+    url("images/background.webp") center/cover no-repeat;
   background-attachment: fixed;
   color: #f8fafc;  
   display: flex;
