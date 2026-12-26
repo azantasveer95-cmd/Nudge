@@ -1,9 +1,20 @@
 from flask import Flask, render_template, request, redirect, url_for, session, jsonify
 from helpers import add_line_numbers, generate_system_prompt, generate_user_prompt
 import analyse
+import mimetypes
+
+
+mimetypes.add_type('image/webp', '.webp')
 
 
 app = Flask(__name__)
+
+
+@app.after_request
+def cache_static_assets(response):
+    if request.path.startswith(app.static_url_path + '/'):
+        response.headers['Cache-Control'] = 'public, max-age=604800'
+    return response
 
 
 # Show the home page

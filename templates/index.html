@@ -6,7 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Prioritize the first-paint assets -->
+    <link rel="preload" href="{{ url_for('static', filename='style.css') }}" as="style">
+    <link rel="preload" href="{{ url_for('static', filename='images/background.webp') }}" as="image" fetchpriority="high">
+    <link rel="preload" href="{{ url_for('static', filename='images/logo.webp') }}" as="image" fetchpriority="high">
 
     <!-- My prject css link -->
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
@@ -24,7 +31,7 @@
         <div class="glass-card">
             <div class="logo-container">
                 <!-- Brand logo -->
-                <img class="nudge-logo" src="{{ url_for('static', filename='images/logo.webp') }}" alt="Nudge logo">
+                <img class="nudge-logo" src="{{ url_for('static', filename='images/logo.webp') }}" alt="Nudge logo" width="130" height="130" fetchpriority="high" decoding="sync">
             </div>
             <!-- Main title -->
             <h1 class="hero-title">Welcome to <span>Nudge</span></h1>
